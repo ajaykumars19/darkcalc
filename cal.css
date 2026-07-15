@@ -1,0 +1,108 @@
+body{
+    background-color: black;
+}
+#container{
+    width: 350px;
+    height: 600px;
+    background-color: black;
+    text-align: center;
+    border: 10px;
+    border-radius: 10px;    
+    padding-top: 20px;
+    margin-top: 80px;
+   border-radius:25px;
+   box-shadow:0px 0px 30px aqua;
+}
+#display{
+   width:100%;
+   height:70px;   
+   border-radius:15px;
+   margin-bottom:20px;
+   background:black;
+   color:aqua;
+   font-size:30px;
+   text-align:right;
+   padding:15px;
+   box-shadow:0px 0px 15px aqua;
+}
+
+.operator{
+    display: inline-flex;
+    justify-content: center;
+    width: 50px;
+    height: 60px;
+    border: 20px solid orange;
+    border-radius:10px;
+    margin: 5px;
+    background-color: orange;
+    color: white;    
+}
+.operator:hover{
+    box-shadow: 0px 0px 30px orange;
+}
+.button{
+    padding: 10px 20px;
+    font-size: 18px;
+    height: 70px;
+    border-radius: 20px;
+    transform: 0.3s;
+    display:grid;
+    grid-template-columns:repeat(4,1fr);
+    gap:10px;
+
+}
+.button{
+    transform:scale(1.2)
+}
+.append{
+    display:inline-flex;
+    justify-content:center;
+    align-items:center;
+    width:60px;
+    border:none;
+    height:60px;
+    border-radius:15px;
+    background:#1e1e1e;
+    color:white;
+    font-size:22px;
+    transition:0.3s;
+}
+.append:hover{
+    transform:scale(1.05);
+    background:aqua;
+    color:black;
+    box-shadow:0px 0px 20px aqua;
+}.zero{
+    grid-column:span 2;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:60px;
+    border:none;
+    border-radius:15px;
+    background:#1e1e1e;
+    color:white;
+    font-size:22px;
+    transition:0.3s;
+}
+.zero:hover{
+    background-color: aqua;
+    box-shadow: 0px 0px 20px aqua;
+}
+
+.equal{
+   background:lightgreen;
+   color:white;
+    display: inline-flex;
+    justify-content: center;
+    width: 50px;
+    height: 60px;
+    border: 20px solid lightgreen;
+    border-radius:10px;
+    margin: 5px;
+}
+
+.equal:hover{
+   background:lightgreen;
+   box-shadow:0px 10px 40px lightgreen;
+}
